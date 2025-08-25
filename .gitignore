@@ -1,0 +1,7 @@
+client
+server
+tui_client
+source/
+destination/
+*.o
+*.exe
